@@ -1,0 +1,43 @@
+1. choose benchmark suite 
+2. download datasets check
+3. downlaod qualities check 
+4. d2v qualities check
+4. download results
+
+- feature importance 
+
+plot ideas 
+- distribution of tasks 
+- categorical vs numerical for datasets
+- 
+
+to do 
+- process the runs to give simple Y 
+  - basic algorithms 
+  - group flows 
+  - find median 
+  - compare algorithms 
+  - create target
+- train meta models
+###
+separate runs into each dataset
+sample from each algorithm to find best algorithm for each dataset to find best 
+faster way to get out runs 
+jupyter nbconvert --to python openml_runs.ipynb
+
+not all runs because too long 
+
+5 minutes for all runs
+128 minutes for filtered runs 
+
+what the fuck. 
+
+1. generate flows done 
+2. use gpt to decipher flows (categorise by 4 algorithms) done
+3. filter out non useful flows (keep those categorised) done
+4. download runs 
+5. filter out runs with flows (keep runs that are categorised by algorithms)
+6. group runs by algorithms 
+7. for each dataset, sample x number of runs per algorithm 
+8. for each sampled run, find the predictive accuracy, and aggregate (median) to estimate algorithm performance
+9. find best algorithm per dataset
